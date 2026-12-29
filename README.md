@@ -10,9 +10,7 @@ The repository contains:
   PostgreSQL.
 - `Database/Create_Tables.sql`: creates the raw-report table and indexes.
 - `Data/fields_faers.yaml`: openFDA/FAERS field definitions and descriptions.
-- `LOG/openfda_requests.log`: records API request errors.
-- `test.ipynb`: exploratory analysis notebook using pharmacovigilance-related
-  data.
+
 
 ## Data source and extracted data
 
